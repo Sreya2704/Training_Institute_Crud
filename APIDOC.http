@@ -1,0 +1,44 @@
+###
+GET http://127.0.0.1:8000/api/leads/
+Accept: application/json
+
+###
+POST http://127.0.0.1:8000/api/leads/
+Content-Type: application/json
+
+{
+    "name":"Rahul Kumar",
+    "email": "rahul@gmail.com",
+    "phone": "9876543210",
+    "course": "Python Django",
+    "qualification": "B.Tech",
+    "source": "Instagram",
+    "status": "new",
+    "follow_up_date": "2026-04-25",
+    "notes": "Interested in full stack development"
+}
+
+###
+GET http://127.0.0.1:8000/api/leads/1/
+Accept: application/json
+
+###
+PUT http://127.0.0.1:8000/api/leads/1/
+Content-Type: application/json
+
+{
+    "name": "Rahul Kumar",
+    "email": "rahul@gmail.com",
+    "phone": "9876543210",
+    "course": "Python Full Stack",
+    "qualification": "B.Tech",
+    "source": "Instagram",
+    "status": "contacted",
+    "follow_up_date": "2026-04-28",
+    "notes": "Asked for fee details"
+
+}
+
+###
+DELETE http://127.0.0.1:8000/api/leads/1/
+Accept: application/json
